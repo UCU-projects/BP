@@ -14,7 +14,7 @@ def leave_keyword_from_file(file_input: str, keyword: str, file_output: str) -> 
     Args:
         file_input (str): The input file containing the keywords.
         keyword (str): The keyword the films in the output file must have.
-        file_output (str): The output file to write the filtered keywords.
+      or item in film_list)  file_output (str): The output file to write the filtered keywords.
 
     Returns:
         int: The number of lines of the keywords list removed from the input file.
